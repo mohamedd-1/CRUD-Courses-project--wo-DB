@@ -1,0 +1,16 @@
+let courses = [
+  {
+    id: 1,
+    name: 'Course 1',
+    price : 100
+  },
+  {
+    id: 2,
+    name: 'Course 2',
+    price : 200
+  }
+
+]
+module.exports ={
+  courses
+}
